@@ -1,4 +1,5 @@
 package pertemuan10;
+
 import java.util.Scanner;
 public class mainhewan {
     public static void main(String[] args) {
@@ -30,5 +31,7 @@ public class mainhewan {
         beruang.tampilkanInfo();
         beruang.bergerak();
         beruang.makan();
+
+        input.close();
     }
 }
