@@ -1,4 +1,4 @@
-package Pertemuan2;
+package pertemuan2;
 
 public class balok {
      public static void main(String[] args) {

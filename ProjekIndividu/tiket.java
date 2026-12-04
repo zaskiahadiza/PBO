@@ -1,9 +1,9 @@
 package ProjekIndividu;
 
 class tiket {
-private String jenis;
-private int harga;
-private String fasilitas;
+    private String jenis;
+    private int harga;
+    private String fasilitas;
 
     public tiket(String jenis, int harga, String fasilitas){
         setJenis(jenis);

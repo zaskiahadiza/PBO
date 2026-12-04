@@ -1,4 +1,4 @@
-package Pertemuan2;
+package pertemuan2;
 
 public class tabung {
     public static void main(String[]args) {

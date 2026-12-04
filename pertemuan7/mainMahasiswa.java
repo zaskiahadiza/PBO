@@ -1,4 +1,4 @@
-package quiz7pert7;
+package pertemuan7;
 
 import java.util.Scanner;
 
