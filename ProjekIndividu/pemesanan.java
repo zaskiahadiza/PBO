@@ -67,7 +67,10 @@ private int jumlah;
         System.out.println(" Nama Pembeli: " + getNamaPembeli());
         System.out.println(" Pilihan konser: " + getKonser().getArtis());
         System.out.println(" Jenis tiket: " + getTiket().getJenis());
-        System.out.println(" Fasilitas: " + getTiket().getFasilitas());
+        // POLYMORPHISM: variabel bertipe tiket, tapi yang dijalankan
+        // adalah tampilkanFasilitas() milik tiketVIP atau tiketReguler
+        System.out.print(" ");
+        getTiket().tampilkanFasilitas();
         System.out.println(" Jumlah tiket: " + getJumlah());
         System.out.println("------------------------------");
         System.out.println(" Total harga: " + getTotal());

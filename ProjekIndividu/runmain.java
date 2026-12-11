@@ -11,8 +11,13 @@ public class runmain {
         konser artis2 = new konser("Lyodra");
         konser artis3 = new konser("Rossa");
 
+        // POLYMORPHISM: semua objek disimpan sebagai tipe tiket,
+        // padahal isinya tiketVIP dan tiketReguler
         tiket tiket1 = new tiketVIP();
         tiket tiket2 = new tiketReguler();
+
+        // Array bertipe tiket yang berisi berbagai jenis tiket
+        tiket[] daftarTiket = {tiket1, tiket2};
 
         String ulang;
 
@@ -39,8 +44,13 @@ public class runmain {
             }
 
             System.out.println("\n=== Jenis Tiket Konser ===");
-            System.out.println("1. " + tiket1.getJenis() + " Rp " + tiket1.getHarga());
-            System.out.println("2. " + tiket2.getJenis() + " Rp " + tiket2.getHarga());
+            // Perulangan memanggil method yang sama (tampilkanFasilitas),
+            // tapi hasilnya berbeda untuk tiap jenis tiket
+            for (int i = 0; i < daftarTiket.length; i++) {
+                System.out.println((i + 1) + ". " + daftarTiket[i].getJenis() + " Rp " + daftarTiket[i].getHarga());
+                System.out.print("   ");
+                daftarTiket[i].tampilkanFasilitas();
+            }
 
             System.out.print("Pilih jenis tiket: ");
             int pilihTiket = input.nextInt();

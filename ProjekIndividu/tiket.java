@@ -1,5 +1,6 @@
 package ProjekIndividu;
 
+// Superclass (kelas induk) untuk semua jenis tiket
 class tiket {
     private String jenis;
     private int harga;
@@ -45,5 +46,11 @@ class tiket {
         } else {
             this.fasilitas = "-";
         }
+    }
+
+    // POLYMORPHISM: method ini namanya sama di semua tiket,
+    // tapi isinya akan diganti (di-override) oleh tiketVIP dan tiketReguler
+    public void tampilkanFasilitas() {
+        System.out.println("Fasilitas: " + getFasilitas());
     }
 }
